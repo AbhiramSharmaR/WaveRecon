@@ -1,0 +1,26 @@
+# Deformable-mirror model.
+#
+# Every numeric value in this file is an ASSUMED PLACEHOLDER.  The influence
+# model is a provisional Gaussian placeholder, not a measured interaction
+# matrix.  Commands are only ever written to files; nothing here can drive a
+# physical mirror.
+
+meta:
+  source: assumed
+  description: >-
+    ASSUMED PLACEHOLDER deformable-mirror layout and provisional Gaussian
+    influence model.
+
+actuator_grid: 8                  # ASSUMED PLACEHOLDER (actuators per side)
+actuator_pitch_m: 0.025           # ASSUMED PLACEHOLDER (pupil-plane pitch)
+coupling: 0.15                    # ASSUMED PLACEHOLDER (nearest-neighbour coupling)
+influence_model: gaussian         # ASSUMED PLACEHOLDER (only "gaussian" implemented)
+stroke_min_rad: -3.0              # ASSUMED PLACEHOLDER (wavefront radians)
+stroke_max_rad: 3.0               # ASSUMED PLACEHOLDER (wavefront radians)
+regularization: 1.0e-3            # ASSUMED PLACEHOLDER
+svd_truncation: 1.0e-6            # ASSUMED PLACEHOLDER
+
+# Safety flag: must be explicitly set to true, after a documented calibration
+# review, before command files may be produced for hardware.  It is deliberately
+# false by default and is NOT a placeholder.
+calibration_validated: false

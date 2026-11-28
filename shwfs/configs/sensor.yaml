@@ -1,0 +1,34 @@
+# Shack-Hartmann sensor geometry.
+#
+# Every numeric value in this file is an ASSUMED PLACEHOLDER.  None of them are
+# measurements of a real instrument.  Replace them with laboratory values and
+# remove the ASSUMED comment before using the pipeline on real frames.
+#
+# Conventions:
+#   * lengths are metres, angles are radians, time is seconds
+#   * pupil_diameter_m is the *telescope* pupil; the lenslet array samples a
+#     demagnified pupil.  lenslet_pitch_m is the pitch at the lenslet/detector,
+#     so the nominal spot separation on the detector is
+#     lenslet_pitch_m / pixel_size_m pixels.
+#   * spot_sigma_px is the Gaussian spot width used only by the simulator.
+
+meta:
+  source: assumed
+  description: >-
+    ASSUMED PLACEHOLDER geometry for a compact Shack-Hartmann wavefront sensor.
+    Values are chosen so that the synthetic demo exercises the full pipeline;
+    they are not a specification of any real ground station.
+
+lenslet_count: 10                 # ASSUMED PLACEHOLDER (N x N lenslets)
+lenslet_pitch_m: 0.0002           # ASSUMED PLACEHOLDER
+focal_length_m: 0.4               # ASSUMED PLACEHOLDER
+pixel_size_m: 1.0e-5              # ASSUMED PLACEHOLDER
+frame_width_px: 320               # ASSUMED PLACEHOLDER
+frame_height_px: 320              # ASSUMED PLACEHOLDER
+wavelength_m: 500.0e-9            # ASSUMED PLACEHOLDER
+pupil_diameter_m: 0.2             # ASSUMED PLACEHOLDER
+frame_interval_s: 0.003           # ASSUMED PLACEHOLDER
+bit_depth: 12                     # ASSUMED PLACEHOLDER
+pupil_obstruction_ratio: 0.0      # ASSUMED PLACEHOLDER (fraction of pupil radius)
+spot_sigma_px: 1.8                # ASSUMED PLACEHOLDER (simulator only)
+gain_e_per_adu: 50.0              # ASSUMED PLACEHOLDER (simulator only)

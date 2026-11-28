@@ -1,0 +1,34 @@
+# Machine-learning baselines (small CPU models).
+#
+# Every numeric value in this file is an ASSUMED PLACEHOLDER.  These are
+# provisional baselines, not tuned or benchmarked models.
+
+meta:
+  source: assumed
+  description: >-
+    ASSUMED PLACEHOLDER training settings for the CNN reconstructor and the
+    temporal predictor.  Models are intentionally small enough for CPU runs.
+
+reconstructor:
+  input: spot_images              # ASSUMED PLACEHOLDER (spot_images | slopes)
+  epochs: 20                      # ASSUMED PLACEHOLDER
+  batch_size: 16                  # ASSUMED PLACEHOLDER
+  learning_rate: 1.0e-3           # ASSUMED PLACEHOLDER
+  hidden_channels: 16             # ASSUMED PLACEHOLDER
+  zernike_modes: 20               # ASSUMED PLACEHOLDER
+  train_samples: 512              # ASSUMED PLACEHOLDER
+  val_samples: 128                # ASSUMED PLACEHOLDER
+  seed: 301                       # ASSUMED PLACEHOLDER
+
+predictor:
+  model: gru                      # ASSUMED PLACEHOLDER (gru | mlp)
+  horizon_frames: 3               # ASSUMED PLACEHOLDER
+  context_frames: 8               # ASSUMED PLACEHOLDER
+  hidden_size: 32                 # ASSUMED PLACEHOLDER
+  epochs: 40                      # ASSUMED PLACEHOLDER
+  batch_size: 16                  # ASSUMED PLACEHOLDER
+  learning_rate: 1.0e-3           # ASSUMED PLACEHOLDER
+  train_sequences: 256            # ASSUMED PLACEHOLDER
+  seed: 302                       # ASSUMED PLACEHOLDER
+
+device: cpu                       # ASSUMED PLACEHOLDER (cpu | cuda)

@@ -1,0 +1,26 @@
+# Per-frame processing configuration.
+#
+# Every tuning value in this file is an ASSUMED PLACEHOLDER.  Values marked
+# "tuned" are meant to be selected on tuning_seeds only; the experiment runner
+# refuses to score a configuration on tuning seeds.
+
+meta:
+  source: assumed
+  description: >-
+    ASSUMED PLACEHOLDER pipeline settings.  Threshold, window, gamma and
+    regularization are provisional baselines.
+
+centroid_method: cog              # ASSUMED PLACEHOLDER (cog | weighted | iwcog)
+threshold_sigma: 5.0              # ASSUMED PLACEHOLDER (tuned)
+window_radius_px: 8               # ASSUMED PLACEHOLDER (tuned)
+gamma: 4.0                        # ASSUMED PLACEHOLDER (4th-order gamma correction)
+background_subtraction: true      # ASSUMED PLACEHOLDER
+background_frames: 8              # ASSUMED PLACEHOLDER
+waffle_handling: project_out      # ASSUMED PLACEHOLDER (off | project_out | constrain)
+zernike_modes: 20                 # ASSUMED PLACEHOLDER (tuned)
+zonal_regularization: 1.0e-3      # ASSUMED PLACEHOLDER (tuned)
+reference_mode: geometric         # ASSUMED PLACEHOLDER (geometric | file | calibration_block)
+reference_file: null              # ASSUMED PLACEHOLDER (path when reference_mode=file)
+calibration_block_frames: 10      # ASSUMED PLACEHOLDER
+neighbor_replacement: true        # ASSUMED PLACEHOLDER
+min_valid_fraction: 0.5           # ASSUMED PLACEHOLDER

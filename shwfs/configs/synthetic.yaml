@@ -1,0 +1,39 @@
+# Synthetic turbulence and detector-noise configuration.
+#
+# Every numeric value in this file is an ASSUMED PLACEHOLDER.  r0 and tau0
+# recovered from these data are therefore checks of the implementation, not
+# measurements of the atmosphere.
+
+meta:
+  source: assumed
+  description: >-
+    ASSUMED PLACEHOLDER synthetic scenario.  r0, L0 and wind speed are chosen
+    to give a tau0 of roughly 10 ms at a 3 ms frame interval, matching the
+    working assumption in the requirements.  They are not site measurements.
+
+r0_m: 0.05                        # ASSUMED PLACEHOLDER
+l0_m: 25.0                        # ASSUMED PLACEHOLDER
+wind_speed_m_s: 1.6               # ASSUMED PLACEHOLDER
+wind_direction_deg: 0.0           # ASSUMED PLACEHOLDER
+n_frames: 80                      # ASSUMED PLACEHOLDER
+
+noise:
+  photons_per_spot: 200000        # ASSUMED PLACEHOLDER
+  read_noise_e: 5.0               # ASSUMED PLACEHOLDER
+  dark_current_e_per_s: 10.0      # ASSUMED PLACEHOLDER
+  crosstalk_fraction: 0.02        # ASSUMED PLACEHOLDER
+
+phase_screen:
+  grid_size: 256                  # ASSUMED PLACEHOLDER
+  method: fft                     # ASSUMED PLACEHOLDER (fft)
+  # ASSUMED PLACEHOLDER (screen size / pupil diameter).  Must exceed
+  # 1 + (n_frames - 1) * wind_speed * frame_interval / pupil_diameter so the
+  # frozen-flow window stays inside the finite screen; 5.0 covers the
+  # configured 80 frames at 1.6 m/s and 3 ms.
+  screen_scale_factor: 5.0
+  subharmonics: true              # ASSUMED PLACEHOLDER
+
+seeds:
+  tuning_seeds: [101, 102, 103]   # ASSUMED PLACEHOLDER
+  test_seeds: [201, 202, 203]     # ASSUMED PLACEHOLDER
+  demo_seed: 202                  # ASSUMED PLACEHOLDER

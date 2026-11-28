@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Project outputs
+outputs/
+*.npy
+*.npz
+
+# Local data (never commit lab or satellite frames)
+data/
+*.bmp
+*.BMP
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
